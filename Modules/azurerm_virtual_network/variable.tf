@@ -1,5 +1,5 @@
 # Variable for virtual networks using a map
-variable "vnet_name" {
+variable "virtual_networks" {
   type = map(object({
     name                = string
     location            = string

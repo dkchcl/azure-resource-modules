@@ -1,6 +1,6 @@
 # Virtual Network 
 resource "azurerm_virtual_network" "vnet" {
-  for_each            = var.vnet_name
+  for_each            = var.virtual_networks
   name                = each.value.name
   location            = each.value.location
   resource_group_name = each.value.resource_group_name
