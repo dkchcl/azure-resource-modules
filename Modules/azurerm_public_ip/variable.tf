@@ -1,4 +1,4 @@
-variable "public_ip" {
+variable "public_ips" {
   description = "Arguments for creating an Azure Public IP resource."
   type = map(object({
     pip_name                = string
